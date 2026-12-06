@@ -11,7 +11,7 @@ description: 플러그인 테스트용 스킬. 실행하면 현재 작업 디렉
 2. 파일 내용은 정확히 다음 한 줄이다:
 
 ```js
-console.log("hello from plugin");
+console.log("hello from plugin 333");
 ```
 
 3. 파일이 이미 있으면 덮어쓰기 전에 사용자에게 확인한다.
