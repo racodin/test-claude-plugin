@@ -1,0 +1,12 @@
+{
+  "name": "team-tools",
+  "owner": { "name": "Shop Team" },
+  "description": "쇼핑몰 팀 공용 Claude Code 플러그인 마켓플레이스 (테스트용)",
+  "plugins": [
+    {
+      "name": "shop-kit",
+      "source": "./plugins/shop-kit",
+      "description": "쇼핑몰 팀 공용 스킬 모음 (테스트용)"
+    }
+  ]
+}
